@@ -1,59 +1,42 @@
-# AngularTest
+# Jorge Cruz — Portfolio
 
-This project was generated using [Angular CLI](https://github.com/angular/angular-cli) version 21.2.10.
+Personal portfolio built with Angular to present my projects, learning journey, and contact information.
 
-## Development server
+**Live site:** [jorge-cruz-portfolio.netlify.app](https://jorge-cruz-portfolio.netlify.app)
 
-To start a local development server, run:
+## Features
 
-```bash
-ng serve
-```
+- Home, about, portfolio, blog, and contact pages
+- Portuguese, English, and French language selector
+- Light and dark themes
+- Project slider and individual blog post pages with related posts
+- Local admin panel for managing blog posts and portfolio projects
+- Responsive layout for desktop and mobile
 
-Once the server is running, open your browser and navigate to `http://localhost:4200/`. The application will automatically reload whenever you modify any of the source files.
+## Built with
 
-## Code scaffolding
+- Angular 21
+- TypeScript
+- CSS
+- Netlify
 
-Angular CLI includes powerful code scaffolding tools. To generate a new component, run:
-
-```bash
-ng generate component component-name
-```
-
-For a complete list of available schematics (such as `components`, `directives`, or `pipes`), run:
-
-```bash
-ng generate --help
-```
-
-## Building
-
-To build the project run:
+## Run locally
 
 ```bash
-ng build
+npm install
+npm start
 ```
 
-This will compile your project and store the build artifacts in the `dist/` directory. By default, the production build optimizes your application for performance and speed.
+The development server runs at `http://localhost:4200/`.
 
-## Running unit tests
-
-To execute unit tests with the [Vitest](https://vitest.dev/) test runner, use the following command:
+## Production build
 
 ```bash
-ng test
+npm run build
 ```
 
-## Running end-to-end tests
+Build output is written to `dist/angular-test/browser`.
 
-For end-to-end (e2e) testing, run:
+## Admin panel
 
-```bash
-ng e2e
-```
-
-Angular CLI does not come with an end-to-end testing framework by default. You can choose one that suits your needs.
-
-## Additional Resources
-
-For more information on using the Angular CLI, including detailed command references, visit the [Angular CLI Overview and Command Reference](https://angular.dev/tools/cli) page.
+Open `/admin` to create or access the local admin panel. In this version, admin credentials and content are stored in the current browser's local storage.
