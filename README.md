@@ -2,7 +2,7 @@
 
 Personal portfolio built with Angular to present my projects, learning journey, and contact information.
 
-**Live site:** [jorge-cruz-portfolio.netlify.app](https://jorge-cruz-portfolio.netlify.app)
+**Live site:** [site-portfolio-v2.netlify.app](https://site-portfolio-v2.netlify.app)
 
 ## Features
 
